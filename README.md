@@ -5,7 +5,7 @@
 A faceless YouTube niche is a channel format where no person appears on camera: a voiceover, captions and visuals carry every video.
 
 <!-- BEGIN UPDATED -->
-Last updated: 2026-11-30. Radar snapshot: 2026-11-29.
+Last updated: 2026-12-07. Radar snapshot: 2026-12-06.
 <!-- END UPDATED -->
 
 **In 30 seconds:**
@@ -62,14 +62,14 @@ The faceless niches breaking out right now are the ones where brand-new channels
 <!-- BEGIN CHANNELS -->
 | Channel | Style | Format | Channel age | Subscribers | Top video views |
 |---|---|---|---|---|---|
-| Jeremy Bearimy | 3D animation | Long-form | 50 days | 68.3K | 940.2K |
-| ConChaser | Stick figure | Long-form | 44 days | 36.2K | 695.5K |
-| DOOMPERK | 3D animation | Long-form | 41 days | 26.4K | 512K |
-| CA Daily English | 3D animation | Long-form | 53 days | 27.1K | 361.8K |
-| Okeanos History | Map animation | Long-form | 40 days | 8.3K | 241.1K |
-| Ziro History | Map animation | Long-form | 57 days | 31.1K | 236.6K |
-| Archive in Minutes | 2D cartoon | Long-form | 60 days | 27.7K | 207.3K |
-| Day One Films | Stick figure | Long-form | 63 days | 113K | 115.9K |
+| Jeremy Bearimy | 3D animation | Long-form | 57 days | 70.4K | 968.9K |
+| ConChaser | Stick figure | Long-form | 51 days | 38.6K | 716.6K |
+| DOOMPERK | Stick figure | Long-form | 48 days | 30.4K | 594.1K |
+| Okeanos History | Map animation | Long-form | 47 days | 9.2K | 276.4K |
+| Archive in Minutes | 2D cartoon | Long-form | 67 days | 29K | 248.6K |
+| Ziro History | Map animation | Long-form | 64 days | 32.8K | 180.3K |
+| Day One Films | 2D cartoon | Shorts | 70 days | 119K | 123.9K |
+| CA Daily English | 3D animation | Long-form | 60 days | 37.1K | 101.2K |
 <!-- END CHANNELS -->
 
 Subscribers and views are YouTube's public counts at the time of the snapshot; they are not estimates. Radar only tracks channels with no on-camera host, so music, gaming streams and creators on camera are left out. The full weekly board, with Shorts and long-form ranked separately, is on [Faceless Radar's YouTube trends](https://facelessreels.tv/radar/youtube).
@@ -105,11 +105,11 @@ Views per subscriber is a video's views divided by its channel's subscribers: a 
 <!-- BEGIN RATIO -->
 | Video | Channel | Style | Views | Views per subscriber |
 |---|---|---|---|---|
-| The Last 77 Seconds of the Florida Learjet 60 Before The Crash | TALEYE | 3D animation | 4.5M | 1074× |
-| The Florida Learjet Crash Reconstructed in 3D: The Last 60 Seconds (New Details) | Fault Lines Official | 3D animation | 1.9M | 175× |
-| Why Perfect Railroads Don't Work | Ricks Clips | Stick figure | 32.3M | 158× |
-| Same fight. Same kid. 😡 vs 🤝 Kids forget what you fought about, never how 💛 | mevsmywife | Stick figure | 8.8M | 109× |
-| Daddy’s LOUD Guitar Woke Up the Whole House… BIG TROUBLE! 😱🎸 \| Slow English (A2) | Milo Fruit Stories | 3D animation | 1.3M | 98.4× |
+| What If 5 Humans Lived Next to a Black Hole for 100 Years? | BrainZap | Stick figure | 602.5K | 139× |
+| I Can Breathe Underwater. The Coast Guard Keeps Saving Me. | One Small If | Stick figure | 1.2M | 118× |
+| The Real Reason Castro Never Tried to Retake Guantanamo Bay from America | Okeanos History | Map animation | 737.9K | 80× |
+| What If You Had Infinite IQ on a Deserted ISLAND? | DOOMPERK | Stick figure | 2M | 64.9× |
+| What If You Had Infinite IQ in PRISON? | DOOMPERK | Stick figure | 1.9M | 61× |
 <!-- END RATIO -->
 
 A high ratio on a small channel is the clearest sign that a format, not an existing audience, is doing the work. That is the kind of format worth studying before you choose a niche.

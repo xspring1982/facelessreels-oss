@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "source": "https://facelessreels.tv",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-12-06",
   "source_url": "https://facelessreels.tv/radar/youtube",
   "counts_note": "YouTube public counts as reported to Radar's weekly crawl.",
   "new_channels": [
@@ -11,302 +11,302 @@
       "format": "Long-form",
       "style": "3D animation",
       "language": "English",
-      "channel_age_days": 50,
-      "subscribers": 68300,
-      "channel_views": 19000000,
-      "top_video_views": 940200
+      "channel_age_days": 57,
+      "subscribers": 70400,
+      "channel_views": 20100000,
+      "top_video_views": 968900
     },
     {
       "channel": "ConChaser",
       "format": "Long-form",
       "style": "Stick figure",
       "language": "English",
-      "channel_age_days": 44,
-      "subscribers": 36200,
-      "channel_views": 13900000,
-      "top_video_views": 695500
+      "channel_age_days": 51,
+      "subscribers": 38600,
+      "channel_views": 16000000,
+      "top_video_views": 716600
     },
     {
       "channel": "DOOMPERK",
       "format": "Long-form",
-      "style": "3D animation",
+      "style": "Stick figure",
       "language": "English",
-      "channel_age_days": 41,
-      "subscribers": 26400,
-      "channel_views": 9600000,
-      "top_video_views": 512000
-    },
-    {
-      "channel": "CA Daily English",
-      "format": "Long-form",
-      "style": "3D animation",
-      "language": "English",
-      "channel_age_days": 53,
-      "subscribers": 27100,
-      "channel_views": 13100000,
-      "top_video_views": 361800
+      "channel_age_days": 48,
+      "subscribers": 30400,
+      "channel_views": 11000000,
+      "top_video_views": 594100
     },
     {
       "channel": "Okeanos History",
       "format": "Long-form",
       "style": "Map animation",
       "language": "English",
-      "channel_age_days": 40,
-      "subscribers": 8300,
-      "channel_views": 4200000,
-      "top_video_views": 241100
-    },
-    {
-      "channel": "Ziro History",
-      "format": "Long-form",
-      "style": "Map animation",
-      "language": "English",
-      "channel_age_days": 57,
-      "subscribers": 31100,
-      "channel_views": 4200000,
-      "top_video_views": 236600
+      "channel_age_days": 47,
+      "subscribers": 9200,
+      "channel_views": 4800000,
+      "top_video_views": 276400
     },
     {
       "channel": "Archive in Minutes",
       "format": "Long-form",
       "style": "2D cartoon",
       "language": "English",
-      "channel_age_days": 60,
-      "subscribers": 27700,
-      "channel_views": 4600000,
-      "top_video_views": 207300
+      "channel_age_days": 67,
+      "subscribers": 29000,
+      "channel_views": 5000000,
+      "top_video_views": 248600
+    },
+    {
+      "channel": "Ziro History",
+      "format": "Long-form",
+      "style": "Map animation",
+      "language": "English",
+      "channel_age_days": 64,
+      "subscribers": 32800,
+      "channel_views": 4500000,
+      "top_video_views": 180300
     },
     {
       "channel": "Day One Films",
-      "format": "Long-form",
-      "style": "Stick figure",
+      "format": "Shorts",
+      "style": "2D cartoon",
       "language": "English",
-      "channel_age_days": 63,
-      "subscribers": 113000,
-      "channel_views": 14900000,
-      "top_video_views": 115900
+      "channel_age_days": 70,
+      "subscribers": 119000,
+      "channel_views": 16000000,
+      "top_video_views": 123900
     },
     {
-      "channel": "Paleoz",
+      "channel": "CA Daily English",
       "format": "Long-form",
       "style": "3D animation",
-      "language": "TR",
-      "channel_age_days": 85,
-      "subscribers": 28600,
-      "channel_views": 4300000,
-      "top_video_views": 110000
+      "language": "English",
+      "channel_age_days": 60,
+      "subscribers": 37100,
+      "channel_views": 20100000,
+      "top_video_views": 101200
     },
     {
       "channel": "One Small If",
       "format": "Long-form",
-      "style": "2D cartoon",
+      "style": "Stick figure",
       "language": "English",
-      "channel_age_days": 48,
-      "subscribers": 9400,
-      "channel_views": 3600000,
-      "top_video_views": 87600
+      "channel_age_days": 55,
+      "subscribers": 10100,
+      "channel_views": 4000000,
+      "top_video_views": 90400
+    },
+    {
+      "channel": "Two Sides of War",
+      "format": "Long-form",
+      "style": "Map animation",
+      "language": "English",
+      "channel_age_days": 73,
+      "subscribers": 10100,
+      "channel_views": 2600000,
+      "top_video_views": 87500
     }
   ],
   "top_videos": [
     {
       "rank": 1,
-      "title": "Why Perfect Railroads Don't Work",
-      "channel": "Ricks Clips",
+      "title": "What If You Had Infinite IQ on a Deserted ISLAND?",
+      "channel": "DOOMPERK",
       "style": "Stick figure",
-      "views": 32300000,
-      "views_per_sub": 158.0
+      "views": 2000000,
+      "views_per_sub": 64.9
     },
     {
       "rank": 2,
-      "title": "The Pink Prison Cell Experiment",
-      "channel": "Ricks Clips",
+      "title": "What If You Had Infinite IQ in PRISON?",
+      "channel": "DOOMPERK",
       "style": "Stick figure",
-      "views": 11900000,
-      "views_per_sub": 58.3
+      "views": 1900000,
+      "views_per_sub": 61.0
     },
     {
       "rank": 3,
-      "title": "Same fight. Same kid. 😡 vs 🤝 Kids forget what you fought about, never how 💛",
-      "channel": "mevsmywife",
+      "title": "I Can Breathe Underwater. The Coast Guard Keeps Saving Me.",
+      "channel": "One Small If",
       "style": "Stick figure",
-      "views": 8800000,
-      "views_per_sub": 109.0
+      "views": 1200000,
+      "views_per_sub": 118.0
     },
     {
       "rank": 4,
-      "title": "The Last 77 Seconds of the Florida Learjet 60 Before The Crash",
-      "channel": "TALEYE",
-      "style": "3D animation",
-      "views": 4500000,
-      "views_per_sub": 1074.0
+      "title": "2 sisters vs 2 brothers 👯‍♀️🤜🤛 part 2 (you asked for it)",
+      "channel": "mevsmywife",
+      "style": "Stick figure",
+      "views": 1100000,
+      "views_per_sub": 13.6
     },
     {
       "rank": 5,
-      "title": "Part 2 🚗 Same trip. Same kid. 😡 vs 🤝 Kids forget where you went, never the ride 💛",
+      "title": "Fake friends show up when you win 🐍 real friends show up when you fall 🤝💛",
       "channel": "mevsmywife",
       "style": "Stick figure",
-      "views": 4200000,
-      "views_per_sub": 52.0
+      "views": 1000000,
+      "views_per_sub": 12.6
     },
     {
       "rank": 6,
-      "title": "Big brothers protect you. Big sisters raise you 🤍",
-      "channel": "mevsmywife",
+      "title": "What If You Could See Everyone's Dating Standards?",
+      "channel": "ConChaser",
       "style": "Stick figure",
-      "views": 4200000,
-      "views_per_sub": 51.3
+      "views": 1000000,
+      "views_per_sub": 26.3
     },
     {
       "rank": 7,
-      "title": "How a Coffin Becomes Your Way Out of the Grave",
-      "channel": "You Made It",
-      "style": "3D animation",
-      "views": 3600000,
-      "views_per_sub": 27.3
+      "title": "What If You Could See Who Finds You Attractive?",
+      "channel": "ConChaser",
+      "style": "Stick figure",
+      "views": 959600,
+      "views_per_sub": 24.9
     },
     {
       "rank": 8,
-      "title": "The Difference Between the House and Senate 🇺🇸🤯 U.S. Congressmen vs Senators",
-      "channel": "GeoGlobeTales",
-      "style": "Map animation",
-      "views": 3200000,
-      "views_per_sub": 1.5
+      "title": "What IF You Were HUNTED by The FBI, But Had Infinite IQ?",
+      "channel": "Jeremy Bearimy",
+      "style": "3D animation",
+      "views": 872200,
+      "views_per_sub": 12.4
     },
     {
       "rank": 9,
-      "title": "Same kid. Same F. 🔋 3% vs FULL. Your words become their inner voice 💛",
-      "channel": "mevsmywife",
-      "style": "Stick figure",
-      "views": 3200000,
-      "views_per_sub": 38.9
+      "title": "The Real Reason Castro Never Tried to Retake Guantanamo Bay from America",
+      "channel": "Okeanos History",
+      "style": "Map animation",
+      "views": 737900,
+      "views_per_sub": 80.0
     },
     {
       "rank": 10,
-      "title": "The oldest got all the rules 📏 the youngest got none 🍼 which one are you? 👇",
-      "channel": "mevsmywife",
+      "title": "What If You Had Infinite Luck in Prison?",
+      "channel": "ConChaser",
       "style": "Stick figure",
-      "views": 3000000,
-      "views_per_sub": 37.0
+      "views": 716600,
+      "views_per_sub": 18.6
     },
     {
       "rank": 11,
-      "title": "Why Time Zones Got So Weird 🇨🇦🇺🇸 Canada vs USA 🕒",
-      "channel": "GeoGlobeTales",
-      "style": "Map animation",
-      "views": 2700000,
-      "views_per_sub": 1.3
+      "title": "What If You Had a PET Tornado?",
+      "channel": "DOOMPERK",
+      "style": "Stick figure",
+      "views": 688800,
+      "views_per_sub": 22.7
     },
     {
       "rank": 12,
-      "title": "Mom keeps you alive. Dad keeps you laughing 😂",
-      "channel": "mevsmywife",
-      "style": "Stick figure",
-      "views": 2300000,
-      "views_per_sub": 28.6
+      "title": "What IF You Had Ultra Instinct in Real Life?",
+      "channel": "Jeremy Bearimy",
+      "style": "3D animation",
+      "views": 669900,
+      "views_per_sub": 9.5
     },
     {
       "rank": 13,
-      "title": "How a Rented House Becomes a $70 Million Bank Heist",
-      "channel": "You Made It",
-      "style": "3D animation",
-      "views": 2200000,
-      "views_per_sub": 16.8
+      "title": "What If 5 Humans Lived Next to a Black Hole for 100 Years?",
+      "channel": "BrainZap",
+      "style": "Stick figure",
+      "views": 602500,
+      "views_per_sub": 139.0
     },
     {
       "rank": 14,
-      "title": "What IF You Could See Who Has a Crush on You?",
-      "channel": "Jeremy Bearimy",
-      "style": "3D animation",
-      "views": 2100000,
-      "views_per_sub": 30.1
+      "title": "What If You Could Only Breathe Underwater?",
+      "channel": "One Small If",
+      "style": "Stick figure",
+      "views": 601400,
+      "views_per_sub": 59.5
     },
     {
       "rank": 15,
-      "title": "The Florida Learjet Crash Reconstructed in 3D: The Last 60 Seconds (New Details)",
-      "channel": "Fault Lines Official",
-      "style": "3D animation",
-      "views": 1900000,
-      "views_per_sub": 175.0
+      "title": "What If SAITAMA Trained You for 100 Days?",
+      "channel": "DOOMPERK",
+      "style": "Stick figure",
+      "views": 594100,
+      "views_per_sub": 19.5
     },
     {
       "rank": 16,
-      "title": "Parents say they don't have a favorite 👀 one got all the love ⭐ the other one stayed anyway 💛",
-      "channel": "mevsmywife",
+      "title": "What If You Had ADMIN COMMANDS in Real Life?",
+      "channel": "DOOMPERK",
       "style": "Stick figure",
-      "views": 1800000,
-      "views_per_sub": 22.5
+      "views": 565700,
+      "views_per_sub": 18.6
     },
     {
       "rank": 17,
-      "title": "What If You Had Infinite IQ on a Deserted ISLAND?",
-      "channel": "DOOMPERK",
-      "style": "3D animation",
-      "views": 1800000,
-      "views_per_sub": 67.3
+      "title": "The Real Reason Canada Never Became Part of the United States",
+      "channel": "Okeanos History",
+      "style": "Map animation",
+      "views": 511600,
+      "views_per_sub": 55.5
     },
     {
       "rank": 18,
-      "title": "What If You Could See Everyone's Future Height?",
-      "channel": "ConChaser",
+      "title": "What If Everyone Else Had 2 Seconds of LAG?",
+      "channel": "DOOMPERK",
       "style": "Stick figure",
-      "views": 1800000,
-      "views_per_sub": 48.6
+      "views": 429500,
+      "views_per_sub": 14.1
     },
     {
       "rank": 19,
-      "title": "What If You Had Infinite IQ in PRISON?",
-      "channel": "DOOMPERK",
+      "title": "What If You Were the ONLY GUY in a Girls Only Prison?",
+      "channel": "Jeremy Bearimy",
       "style": "3D animation",
-      "views": 1600000,
-      "views_per_sub": 62.5
+      "views": 400300,
+      "views_per_sub": 5.7
     },
     {
       "rank": 20,
-      "title": "Her 5 minutes vs my 5 minutes ⏳ …and she wore the FIRST dress 💀 Tag the one who's \"almost ready\" 👇",
-      "channel": "mevsmywife",
-      "style": "Stick figure",
-      "views": 1500000,
-      "views_per_sub": 19.0
+      "title": "YOUR BRAIN IS FRIED",
+      "channel": "Day One Films",
+      "style": "2D cartoon",
+      "views": 383800,
+      "views_per_sub": 3.2
     },
     {
       "rank": 21,
-      "title": "What IF You Saved Your School From a Shooting?",
-      "channel": "Jeremy Bearimy",
+      "title": "Why is Leo So BIG!?... Then He Starts THIS Healthy Routine! | English Story (A2)",
+      "channel": "CA Daily English",
       "style": "3D animation",
-      "views": 1300000,
-      "views_per_sub": 18.7
+      "views": 372800,
+      "views_per_sub": 10.0
     },
     {
       "rank": 22,
-      "title": "The cousin they compared you to… was hearing your name too 💔",
-      "channel": "mevsmywife",
-      "style": "Stick figure",
-      "views": 1300000,
-      "views_per_sub": 15.6
+      "title": "Tarihin En Büyük Hayvanını Neredeyse Yok Ettik | Mavi Balina 4K",
+      "channel": "Paleoz",
+      "style": "3D animation",
+      "views": 364000,
+      "views_per_sub": 12.7
     },
     {
       "rank": 23,
-      "title": "Daddy’s LOUD Guitar Woke Up the Whole House… BIG TROUBLE! 😱🎸 | Slow English (A2)",
+      "title": "Baby Tomato Couldn’t WAIT… Then THIS Happened! 😱🍅 | Slow English (A2)",
       "channel": "Milo Fruit Stories",
       "style": "3D animation",
-      "views": 1300000,
-      "views_per_sub": 98.4
+      "views": 353300,
+      "views_per_sub": 22.8
     },
     {
       "rank": 24,
-      "title": "He said “tomorrow” 4,000 times 🚬",
-      "channel": "mevsmywife",
-      "style": "Stick figure",
-      "views": 1200000,
-      "views_per_sub": 15.4
+      "title": "What Happens When You Quit Lust For 30 Days",
+      "channel": "Day One Films",
+      "style": "2D cartoon",
+      "views": 351900,
+      "views_per_sub": 3.0
     },
     {
       "rank": 25,
-      "title": "How a Hideout Becomes Derinkuyu, the Underground City",
-      "channel": "You Made It",
+      "title": "Leo's Trumpet Wakes Mother... Then Dad Lets Him Learn When to Be Loud or Quiet! | English Story (A2)",
+      "channel": "CA Daily English",
       "style": "3D animation",
-      "views": 1200000,
-      "views_per_sub": 8.7
+      "views": 349400,
+      "views_per_sub": 9.4
     }
   ]
 }
