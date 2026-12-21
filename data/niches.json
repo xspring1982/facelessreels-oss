@@ -1,21 +1,8 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-21",
   "source": "https://facelessreels.tv",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "niches": [
-    {
-      "niche": "Anime stories",
-      "category": "Stories & drama",
-      "category_url": null,
-      "style": "Anime",
-      "format": "9:16 Shorts",
-      "description": "Short anime-style episodes with recurring characters, their own voices and subtitles.",
-      "page_url": "https://facelessreels.tv/niches/anime-stories",
-      "example_channel": null,
-      "example_subscribers": null,
-      "example_top_video_views": null,
-      "examples_as_of": "2026-12-13"
-    },
     {
       "niche": "Mystery cartoons",
       "category": "Scary & mystery stories",
@@ -27,7 +14,7 @@
       "example_channel": "Milo Fruit Stories",
       "example_subscribers": 15500,
       "example_top_video_views": 1300000,
-      "examples_as_of": "2026-12-13"
+      "examples_as_of": "2026-12-20"
     },
     {
       "niche": "Scary stories",
@@ -40,7 +27,7 @@
       "example_channel": "Depth Theory",
       "example_subscribers": 45800,
       "example_top_video_views": 10600000,
-      "examples_as_of": "2026-12-13"
+      "examples_as_of": "2026-12-20"
     },
     {
       "niche": "Painted history",
@@ -53,7 +40,7 @@
       "example_channel": "Ricks Clips",
       "example_subscribers": 241000,
       "example_top_video_views": 36100000,
-      "examples_as_of": "2026-12-13"
+      "examples_as_of": "2026-12-20"
     },
     {
       "niche": "Battle maps",
@@ -66,7 +53,7 @@
       "example_channel": null,
       "example_subscribers": null,
       "example_top_video_views": null,
-      "examples_as_of": "2026-12-13"
+      "examples_as_of": "2026-12-20"
     },
     {
       "niche": "Stick figure explainers",
@@ -79,7 +66,7 @@
       "example_channel": null,
       "example_subscribers": null,
       "example_top_video_views": null,
-      "examples_as_of": "2026-12-13"
+      "examples_as_of": "2026-12-20"
     },
     {
       "niche": "Cartoon what-ifs",
@@ -90,9 +77,9 @@
       "description": "One hypothetical per video, told with flat-vector cartoon characters over painted places.",
       "page_url": "https://facelessreels.tv/niches/what-if-videos",
       "example_channel": "DOOMPERK",
-      "example_subscribers": 33800,
-      "example_top_video_views": 2200000,
-      "examples_as_of": "2026-12-13"
+      "example_subscribers": 35600,
+      "example_top_video_views": 2300000,
+      "examples_as_of": "2026-12-20"
     },
     {
       "niche": "Stick figure sitcom",
@@ -105,7 +92,7 @@
       "example_channel": "BrainZap",
       "example_subscribers": 4300,
       "example_top_video_views": 960400,
-      "examples_as_of": "2026-12-13"
+      "examples_as_of": "2026-12-20"
     },
     {
       "niche": "Mythology stories",
@@ -118,7 +105,7 @@
       "example_channel": null,
       "example_subscribers": null,
       "example_top_video_views": null,
-      "examples_as_of": "2026-12-13"
+      "examples_as_of": "2026-12-20"
     },
     {
       "niche": "Bible stories animation",
@@ -131,7 +118,7 @@
       "example_channel": null,
       "example_subscribers": null,
       "example_top_video_views": null,
-      "examples_as_of": "2026-12-13"
+      "examples_as_of": "2026-12-20"
     }
   ]
 }

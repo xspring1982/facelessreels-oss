@@ -5,7 +5,7 @@
 A faceless YouTube niche is a channel format where no person appears on camera: a voiceover, captions and visuals carry every video.
 
 <!-- BEGIN UPDATED -->
-Last updated: 2026-12-14. Radar snapshot: 2026-12-13.
+Last updated: 2026-12-21. Radar snapshot: 2026-12-20.
 <!-- END UPDATED -->
 
 **In 30 seconds:**
@@ -41,7 +41,6 @@ These are the faceless niches FacelessReels.tv makes videos in today, grouped by
 <!-- BEGIN NICHES -->
 | Niche | Category | Style | Format | What the videos are |
 |---|---|---|---|---|
-| [Anime stories](https://facelessreels.tv/niches/anime-stories) | Stories & drama | Anime | 9:16 Shorts | Short anime-style episodes with recurring characters, their own voices and subtitles. |
 | [Mystery cartoons](https://facelessreels.tv/niches/mystery-cartoon-stories) | Scary & mystery stories | 2D cartoon | 9:16 Shorts | A cartoon cast works out one small everyday puzzle, each with their own voice, and ends on a cliffhanger. |
 | [Scary stories](https://facelessreels.tv/niches/scary-stories) | Scary & mystery stories | Image slideshow | 9:16 Shorts | Original horror stories told by a calm narrator over moody illustrated scenes. |
 | [Painted history](https://facelessreels.tv/niches/history) | [History & war stories](https://facelessreels.tv/niches/history-war) | Image slideshow | 9:16 Shorts | One story per video, such as a battle, an odd law or a forgotten machine, over painted documentary scenes. |
@@ -62,14 +61,14 @@ The faceless niches breaking out right now are the ones where brand-new channels
 <!-- BEGIN CHANNELS -->
 | Channel | Style | Format | Channel age | Subscribers | Top video views |
 |---|---|---|---|---|---|
-| ConChaser | Stick figure | Long-form | 58 days | 40.3K | 931.9K |
-| Jeremy Bearimy | 3D animation | Long-form | 64 days | 71.8K | 717.1K |
-| DOOMPERK | Stick figure | Long-form | 55 days | 33.8K | 673K |
-| Okeanos History | Map animation | Long-form | 54 days | 10.1K | 280K |
-| Archive in Minutes | 2D cartoon | Long-form | 74 days | 29.6K | 251K |
-| Ziro History | Map animation | Long-form | 71 days | 34.9K | 181.7K |
-| CA Daily English | 3D animation | Long-form | 67 days | 43.9K | 170.8K |
-| Day One Films | 2D cartoon | Shorts | 77 days | 123K | 126K |
+| Jeremy Bearimy | 3D animation | Long-form | 71 days | 72.8K | 746.9K |
+| ConChaser | Stick figure | Long-form | 66 days | 41.8K | 441.7K |
+| DOOMPERK | Stick figure | Long-form | 63 days | 35.6K | 433.1K |
+| Archive in Minutes | 2D cartoon | Long-form | 81 days | 30.2K | 251.7K |
+| Ziro History | Map animation | Long-form | 78 days | 37K | 230.1K |
+| Okeanos History | Map animation | Long-form | 61 days | 10.9K | 205K |
+| CA Daily English | 3D animation | Long-form | 74 days | 45.9K | 172.8K |
+| Day One Films | 2D cartoon | Shorts | 84 days | 127K | 128K |
 <!-- END CHANNELS -->
 
 Subscribers and views are YouTube's public counts at the time of the snapshot; they are not estimates. Radar only tracks channels with no on-camera host, so music, gaming streams and creators on camera are left out. The full weekly board, with Shorts and long-form ranked separately, is on [Faceless Radar's YouTube trends](https://facelessreels.tv/radar/youtube).
@@ -105,11 +104,11 @@ Views per subscriber is a video's views divided by its channel's subscribers: a 
 <!-- BEGIN RATIO -->
 | Video | Channel | Style | Views | Views per subscriber |
 |---|---|---|---|---|
-| I Can Breathe Underwater. The Coast Guard Keeps Saving Me. | One Small If | Stick figure | 1.2M | 118× |
-| The Real Reason Castro Never Tried to Retake Guantanamo Bay from America | Okeanos History | Map animation | 826.8K | 81.9× |
-| What If You Could Only Breathe Underwater? | One Small If | Stick figure | 685K | 65.9× |
-| Why Do Orcas Keep Trying to Feed Humans. It's Not Kindness | ApexMorph | 2D cartoon | 664.5K | 54.5× |
-| Your Life as Elizabeth I | In Their Shoes | 2D cartoon | 400.4K | 52.7× |
+| Scientists Dropped A Cow 1629 Meters Down. Heres What Ate It | ApexMorph | 2D cartoon | 1M | 82.5× |
+| What If You Could Only Breathe Underwater? | One Small If | Stick figure | 721.2K | 68× |
+| Why Do Orcas Keep Trying to Feed Humans. It's Not Kindness | ApexMorph | 2D cartoon | 718.8K | 58.9× |
+| Why Even Orcas Fear These 3 Animals | ApexMorph | 2D cartoon | 678.9K | 55.6× |
+| Your Life as Elizabeth I | In Their Shoes | 2D cartoon | 454.5K | 54.4× |
 <!-- END RATIO -->
 
 A high ratio on a small channel is the clearest sign that a format, not an existing audience, is doing the work. That is the kind of format worth studying before you choose a niche.

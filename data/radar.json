@@ -1,312 +1,312 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-21",
   "source": "https://facelessreels.tv",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "snapshot_date": "2026-12-13",
+  "snapshot_date": "2026-12-20",
   "source_url": "https://facelessreels.tv/radar/youtube",
   "counts_note": "YouTube public counts as reported to Radar's weekly crawl.",
   "new_channels": [
-    {
-      "channel": "ConChaser",
-      "format": "Long-form",
-      "style": "Stick figure",
-      "language": "English",
-      "channel_age_days": 58,
-      "subscribers": 40300,
-      "channel_views": 17200000,
-      "top_video_views": 931900
-    },
     {
       "channel": "Jeremy Bearimy",
       "format": "Long-form",
       "style": "3D animation",
       "language": "English",
-      "channel_age_days": 64,
-      "subscribers": 71800,
-      "channel_views": 20800000,
-      "top_video_views": 717100
+      "channel_age_days": 71,
+      "subscribers": 72800,
+      "channel_views": 21400000,
+      "top_video_views": 746900
+    },
+    {
+      "channel": "ConChaser",
+      "format": "Long-form",
+      "style": "Stick figure",
+      "language": "English",
+      "channel_age_days": 66,
+      "subscribers": 41800,
+      "channel_views": 18400000,
+      "top_video_views": 441700
     },
     {
       "channel": "DOOMPERK",
       "format": "Long-form",
       "style": "Stick figure",
       "language": "English",
-      "channel_age_days": 55,
-      "subscribers": 33800,
-      "channel_views": 12300000,
-      "top_video_views": 673000
-    },
-    {
-      "channel": "Okeanos History",
-      "format": "Long-form",
-      "style": "Map animation",
-      "language": "English",
-      "channel_age_days": 54,
-      "subscribers": 10100,
-      "channel_views": 5500000,
-      "top_video_views": 280000
+      "channel_age_days": 63,
+      "subscribers": 35600,
+      "channel_views": 13000000,
+      "top_video_views": 433100
     },
     {
       "channel": "Archive in Minutes",
       "format": "Long-form",
       "style": "2D cartoon",
       "language": "English",
-      "channel_age_days": 74,
-      "subscribers": 29600,
-      "channel_views": 5100000,
-      "top_video_views": 251000
+      "channel_age_days": 81,
+      "subscribers": 30200,
+      "channel_views": 5300000,
+      "top_video_views": 251700
     },
     {
       "channel": "Ziro History",
       "format": "Long-form",
       "style": "Map animation",
       "language": "English",
-      "channel_age_days": 71,
-      "subscribers": 34900,
-      "channel_views": 4900000,
-      "top_video_views": 181700
+      "channel_age_days": 78,
+      "subscribers": 37000,
+      "channel_views": 5300000,
+      "top_video_views": 230100
+    },
+    {
+      "channel": "Okeanos History",
+      "format": "Long-form",
+      "style": "Map animation",
+      "language": "English",
+      "channel_age_days": 61,
+      "subscribers": 10900,
+      "channel_views": 6000000,
+      "top_video_views": 205000
     },
     {
       "channel": "CA Daily English",
       "format": "Long-form",
       "style": "3D animation",
       "language": "English",
-      "channel_age_days": 67,
-      "subscribers": 43900,
-      "channel_views": 24100000,
-      "top_video_views": 170800
+      "channel_age_days": 74,
+      "subscribers": 45900,
+      "channel_views": 23500000,
+      "top_video_views": 172800
     },
     {
       "channel": "Day One Films",
       "format": "Shorts",
       "style": "2D cartoon",
       "language": "English",
-      "channel_age_days": 77,
-      "subscribers": 123000,
-      "channel_views": 16800000,
-      "top_video_views": 126000
-    },
-    {
-      "channel": "NEXORA CINEMA",
-      "format": "Long-form",
-      "style": "AI video",
-      "language": "English",
-      "channel_age_days": 83,
-      "subscribers": 33600,
-      "channel_views": 6400000,
-      "top_video_views": 101300
+      "channel_age_days": 84,
+      "subscribers": 127000,
+      "channel_views": 17500000,
+      "top_video_views": 128000
     },
     {
       "channel": "One Small If",
       "format": "Long-form",
       "style": "Stick figure",
       "language": "English",
-      "channel_age_days": 62,
-      "subscribers": 10400,
-      "channel_views": 4200000,
-      "top_video_views": 87900
+      "channel_age_days": 69,
+      "subscribers": 10600,
+      "channel_views": 4300000,
+      "top_video_views": 88000
+    },
+    {
+      "channel": "Two Sides of War",
+      "format": "Long-form",
+      "style": "Map animation",
+      "language": "English",
+      "channel_age_days": 87,
+      "subscribers": 10100,
+      "channel_views": 2600000,
+      "top_video_views": 87700
     }
   ],
   "top_videos": [
     {
       "rank": 1,
-      "title": "I Can Breathe Underwater. The Coast Guard Keeps Saving Me.",
-      "channel": "One Small If",
-      "style": "Stick figure",
-      "views": 1200000,
-      "views_per_sub": 118.0
-    },
-    {
-      "rank": 2,
-      "title": "What If You Could See Everyone's Dating Standards?",
-      "channel": "ConChaser",
-      "style": "Stick figure",
-      "views": 1200000,
-      "views_per_sub": 28.7
-    },
-    {
-      "rank": 3,
-      "title": "What IF You Were HUNTED by The FBI, But Had Infinite IQ?",
-      "channel": "Jeremy Bearimy",
-      "style": "3D animation",
-      "views": 978900,
-      "views_per_sub": 13.6
-    },
-    {
-      "rank": 4,
       "title": "What If You Had Infinite Luck in Prison?",
       "channel": "ConChaser",
       "style": "Stick figure",
-      "views": 931900,
-      "views_per_sub": 23.1
+      "views": 1000000,
+      "views_per_sub": 24.8
     },
     {
-      "rank": 5,
-      "title": "The Real Reason Castro Never Tried to Retake Guantanamo Bay from America",
-      "channel": "Okeanos History",
-      "style": "Map animation",
-      "views": 826800,
-      "views_per_sub": 81.9
-    },
-    {
-      "rank": 6,
-      "title": "What If You Could Only Breathe Underwater?",
-      "channel": "One Small If",
-      "style": "Stick figure",
-      "views": 685000,
-      "views_per_sub": 65.9
-    },
-    {
-      "rank": 7,
-      "title": "What If SAITAMA Trained You for 100 Days?",
-      "channel": "DOOMPERK",
-      "style": "Stick figure",
-      "views": 673000,
-      "views_per_sub": 19.9
-    },
-    {
-      "rank": 8,
-      "title": "Why Do Orcas Keep Trying to Feed Humans. It's Not Kindness",
-      "channel": "ApexMorph",
-      "style": "2D cartoon",
-      "views": 664500,
-      "views_per_sub": 54.5
-    },
-    {
-      "rank": 9,
+      "rank": 2,
       "title": "Scientists Dropped A Cow 1629 Meters Down. Heres What Ate It",
       "channel": "ApexMorph",
       "style": "2D cartoon",
-      "views": 594600,
-      "views_per_sub": 48.7
+      "views": 1000000,
+      "views_per_sub": 82.5
     },
     {
-      "rank": 10,
+      "rank": 3,
+      "title": "What If You Could Only Breathe Underwater?",
+      "channel": "One Small If",
+      "style": "Stick figure",
+      "views": 721200,
+      "views_per_sub": 68.0
+    },
+    {
+      "rank": 4,
+      "title": "Why Do Orcas Keep Trying to Feed Humans. It's Not Kindness",
+      "channel": "ApexMorph",
+      "style": "2D cartoon",
+      "views": 718800,
+      "views_per_sub": 58.9
+    },
+    {
+      "rank": 5,
       "title": "Why Even Orcas Fear These 3 Animals",
       "channel": "ApexMorph",
       "style": "2D cartoon",
-      "views": 579700,
-      "views_per_sub": 47.5
+      "views": 678900,
+      "views_per_sub": 55.6
     },
     {
-      "rank": 11,
-      "title": "Tarihin En Büyük Hayvanını Neredeyse Yok Ettik | Mavi Balina 4K",
-      "channel": "Paleoz",
-      "style": "3D animation",
-      "views": 493300,
-      "views_per_sub": 17.2
-    },
-    {
-      "rank": 12,
-      "title": "What If You Were the ONLY GUY in a Girls Only Prison?",
-      "channel": "Jeremy Bearimy",
-      "style": "3D animation",
-      "views": 433000,
-      "views_per_sub": 6.0
-    },
-    {
-      "rank": 13,
-      "title": "YOUR BRAIN IS FRIED",
-      "channel": "Day One Films",
-      "style": "2D cartoon",
-      "views": 420600,
-      "views_per_sub": 3.4
-    },
-    {
-      "rank": 14,
+      "rank": 6,
       "title": "Your Life as Elizabeth I",
       "channel": "In Their Shoes",
       "style": "2D cartoon",
-      "views": 400400,
-      "views_per_sub": 52.7
+      "views": 454500,
+      "views_per_sub": 54.4
     },
     {
-      "rank": 15,
-      "title": "Your Life as Genghis Khan",
-      "channel": "In Their Shoes",
+      "rank": 7,
+      "title": "YOUR BRAIN IS FRIED",
+      "channel": "Day One Films",
       "style": "2D cartoon",
-      "views": 319500,
-      "views_per_sub": 42.0
+      "views": 439400,
+      "views_per_sub": 3.5
     },
     {
-      "rank": 16,
+      "rank": 8,
       "title": "What If Everyone Could See Your Body Fat Percentage?",
       "channel": "ConChaser",
       "style": "Stick figure",
-      "views": 299600,
-      "views_per_sub": 7.4
+      "views": 328800,
+      "views_per_sub": 7.9
     },
     {
-      "rank": 17,
-      "title": "What If Every Insult Made You More Attractive?",
-      "channel": "ConChaser",
-      "style": "Stick figure",
-      "views": 297600,
-      "views_per_sub": 7.4
-    },
-    {
-      "rank": 18,
+      "rank": 9,
       "title": "What If You Had Infinite IQ in AREA 51?",
       "channel": "DOOMPERK",
       "style": "Stick figure",
-      "views": 281200,
-      "views_per_sub": 8.3
+      "views": 311900,
+      "views_per_sub": 8.8
     },
     {
-      "rank": 19,
-      "title": "What If Everyone Had a Secret Rating for You?",
-      "channel": "ConChaser",
-      "style": "Stick figure",
-      "views": 232200,
-      "views_per_sub": 5.8
-    },
-    {
-      "rank": 20,
-      "title": "Idi Amin Expelled 80K Asians in 90 Days and Wrecked Uganda — Then It Had to Ask Them BACK",
-      "channel": "Empty Palaces",
-      "style": "Motion graphics",
-      "views": 196700,
-      "views_per_sub": 13.9
-    },
-    {
-      "rank": 21,
-      "title": "I Made YOUR Dumb \"What If\" Ideas?",
-      "channel": "Jeremy Bearimy",
-      "style": "3D animation",
-      "views": 191400,
-      "views_per_sub": 2.7
-    },
-    {
-      "rank": 22,
-      "title": "What If You Could Double Jump In Real Life?",
-      "channel": "Jeremy Bearimy",
-      "style": "3D animation",
-      "views": 180300,
-      "views_per_sub": 2.5
-    },
-    {
-      "rank": 23,
-      "title": "What If You Could See Who Your Parents Are Most Proud Of?",
-      "channel": "ConChaser",
-      "style": "Stick figure",
-      "views": 173700,
-      "views_per_sub": 4.3
-    },
-    {
-      "rank": 24,
+      "rank": 10,
       "title": "The ENTIRE History of Native America in 38 minutes",
       "channel": "Ziro History",
       "style": "Map animation",
-      "views": 172700,
-      "views_per_sub": 4.9
+      "views": 230100,
+      "views_per_sub": 6.2
+    },
+    {
+      "rank": 11,
+      "title": "What If You Could See Who Your Parents Are Most Proud Of?",
+      "channel": "ConChaser",
+      "style": "Stick figure",
+      "views": 192900,
+      "views_per_sub": 4.6
+    },
+    {
+      "rank": 12,
+      "title": "History of Karnataka | जिस शहर में हीरे खुलेआम बिकते थे, वो कैसे मिट गया?",
+      "channel": "History Climax",
+      "style": "AI video",
+      "views": 189200,
+      "views_per_sub": 10.0
+    },
+    {
+      "rank": 13,
+      "title": "The Real Reason the Border States Never Joined the Confederacy",
+      "channel": "Okeanos History",
+      "style": "Map animation",
+      "views": 188000,
+      "views_per_sub": 17.2
+    },
+    {
+      "rank": 14,
+      "title": "What If You Could Access the Internet From 2050?",
+      "channel": "ConChaser",
+      "style": "Stick figure",
+      "views": 175500,
+      "views_per_sub": 4.2
+    },
+    {
+      "rank": 15,
+      "title": "What If You NEVER Needed to BREATHE?",
+      "channel": "DOOMPERK",
+      "style": "Stick figure",
+      "views": 167400,
+      "views_per_sub": 4.7
+    },
+    {
+      "rank": 16,
+      "title": "17 Things Turkmenistan's Dictator Did That Seem FAKE (But Are 100% Real)",
+      "channel": "Empty Palaces",
+      "style": "Motion graphics",
+      "views": 153800,
+      "views_per_sub": 10.5
+    },
+    {
+      "rank": 17,
+      "title": "What If You Were Hunted by 100 Hitmen, But Had Infinite Luck",
+      "channel": "Jeremy Bearimy",
+      "style": "3D animation",
+      "views": 138200,
+      "views_per_sub": 1.9
+    },
+    {
+      "rank": 18,
+      "title": "What If You Were Born With Infinite Knowledge?",
+      "channel": "ConChaser",
+      "style": "Stick figure",
+      "views": 134300,
+      "views_per_sub": 3.2
+    },
+    {
+      "rank": 19,
+      "title": "What If Every Hour in the Gym Gave You a Year of Progress?",
+      "channel": "ConChaser",
+      "style": "Stick figure",
+      "views": 119500,
+      "views_per_sub": 2.9
+    },
+    {
+      "rank": 20,
+      "title": "What IF Everyone Could See How You REALLY Felt?",
+      "channel": "Jeremy Bearimy",
+      "style": "3D animation",
+      "views": 117100,
+      "views_per_sub": 1.6
+    },
+    {
+      "rank": 21,
+      "title": "What You'd Have Felt on This Plane During the LA Earthquake",
+      "channel": "TALEYE",
+      "style": "3D animation",
+      "views": 97000,
+      "views_per_sub": 20.4
+    },
+    {
+      "rank": 22,
+      "title": "What If Your CRUSH Became Your BODYGUARD?",
+      "channel": "Jeremy Bearimy",
+      "style": "3D animation",
+      "views": 94000,
+      "views_per_sub": 1.3
+    },
+    {
+      "rank": 23,
+      "title": "What If You Built a Secret UNDERGROUND City Under Your House?",
+      "channel": "DOOMPERK",
+      "style": "Stick figure",
+      "views": 92400,
+      "views_per_sub": 2.6
+    },
+    {
+      "rank": 24,
+      "title": "The Real Reason the Virginias Never Got Back Together",
+      "channel": "Okeanos History",
+      "style": "Map animation",
+      "views": 89500,
+      "views_per_sub": 8.2
     },
     {
       "rank": 25,
-      "title": "History of Madhya Pradesh: जंगल में छिपे खजुराहो के मंदिर, सांची का रहस्य और रानियों की धरती",
-      "channel": "History Climax",
-      "style": "AI video",
-      "views": 168700,
-      "views_per_sub": 9.3
+      "title": "What If You Could Buy Things That Don't Exist?",
+      "channel": "ConChaser",
+      "style": "Stick figure",
+      "views": 87500,
+      "views_per_sub": 2.1
     }
   ]
 }
